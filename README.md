@@ -35,7 +35,7 @@ A Telegram project built around a story-driven HTML5 roguelite. The bot and game
 <p align="center">
   <strong><a href="https://telegram-poop-game.klaksivex.workers.dev/game/">PLAY THE GAME ↗</a></strong>
   &nbsp;·&nbsp;
-  <a href="https://telegram-poop-bot.klaksivex.workers.dev">OPEN BOT ↗</a>
+  <a href="https://telegram-poop-bot.klaksivex.workers.dev">BOT WORKER ↗</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Ga4iGnida/telegram-poop-game">Game source</a>
   &nbsp;·&nbsp;
