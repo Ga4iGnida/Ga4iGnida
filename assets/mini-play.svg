@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="30" viewBox="0 0 210 30" role="img" aria-label="Play the game online">
+  <rect x="1" y="1" width="208" height="28" rx="14" fill="#10091D" stroke="#FF2DAA" stroke-opacity=".65"/>
+  <path d="M22 10 L32 15 L22 20 Z" fill="#FF2DAA"/>
+  <text x="118" y="19.5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="2" fill="#F2EFFF">PLAY GAME</text>
+  <text x="186" y="19.5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#FF2DAA">&#8250;</text>
+</svg>

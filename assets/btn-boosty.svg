@@ -6,6 +6,7 @@
     </linearGradient>
   </defs>
   <rect x="1" y="1" width="218" height="42" rx="21" fill="#10091D" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="7" y="7" width="206" height="30" rx="15" fill="none" stroke="#FF9B54" stroke-opacity=".2"/>
   <rect x="20" y="19" width="7" height="7" transform="rotate(45 23.5 22.5)" fill="#FF9B54"/>
   <text x="112" y="27" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="3" fill="#F2EFFF">BOOSTY</text>
   <text x="196" y="27" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#FF9B54">&#8250;</text>

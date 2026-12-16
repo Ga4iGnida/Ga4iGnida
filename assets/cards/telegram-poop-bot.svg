@@ -14,10 +14,6 @@
       <stop offset=".45" stop-color="#F2EFFF"/>
       <stop offset="1" stop-color="#FF2DAA"/>
     </linearGradient>
-    <linearGradient id="scene" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#171025"/>
-      <stop offset="1" stop-color="#0B0616"/>
-    </linearGradient>
     <radialGradient id="glow" cx=".5" cy=".5" r=".5">
       <stop offset="0" stop-color="#00E5FF" stop-opacity=".22"/>
       <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
@@ -26,58 +22,54 @@
       <rect width="6" height="3" fill="#000" opacity=".5"/>
     </pattern>
     <clipPath id="frame"><rect x="2" y="2" width="636" height="336" rx="16"/></clipPath>
-    <clipPath id="sceneclip"><rect x="356" y="28" width="256" height="284" rx="10"/></clipPath>
   </defs>
 
   <rect x="2" y="2" width="636" height="336" rx="16" fill="url(#bg)"/>
 
   <g clip-path="url(#frame)">
-    <g clip-path="url(#sceneclip)">
-      <rect x="356" y="28" width="256" height="284" fill="url(#scene)"/>
-      <g transform="translate(356 28)">
-        <g stroke="#00E5FF" stroke-opacity=".06">
-          <line x1="64" y1="0" x2="64" y2="284"/>
-          <line x1="128" y1="0" x2="128" y2="284"/>
-          <line x1="192" y1="0" x2="192" y2="284"/>
-          <line x1="0" y1="71" x2="256" y2="71"/>
-          <line x1="0" y1="142" x2="256" y2="142"/>
-          <line x1="0" y1="213" x2="256" y2="213"/>
-        </g>
-        <ellipse cx="128" cy="150" rx="150" ry="110" fill="url(#glow)"/>
+    <ellipse cx="320" cy="120" rx="300" ry="140" fill="url(#glow)" opacity=".7"/>
 
-        <rect x="24" y="22" width="208" height="228" rx="10" fill="#0F081B" stroke="#241044"/>
-        <rect x="24" y="22" width="208" height="38" rx="10" fill="#171025"/>
-        <rect x="24" y="50" width="208" height="10" fill="#171025"/>
-        <circle cx="42" cy="41" r="9" fill="#00E5FF" fill-opacity=".15" stroke="#00E5FF"/>
-        <path d="M38 44 L42 36 L46 44 L42 41 Z" fill="#00E5FF"/>
-        <text x="58" y="40" font-family="Consolas, 'Courier New', monospace" font-size="8" letter-spacing="1.5" fill="#F2EFFF">EXES BOT</text>
-        <circle cx="58" cy="46" r="2" fill="#00E5FF"/>
-        <text x="64" y="48" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#00E5FF">online</text>
+    <text x="32" y="66" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" font-style="italic" fill="url(#chrome)">EXES</text>
+    <text x="32" y="100" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" font-style="italic" fill="url(#chrome)">TELEGRAM BOT</text>
+    <text x="32" y="122" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="2.5" fill="#00E5FF">TELEGRAM BOT // grammY // D1</text>
+    <text x="608" y="46" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#00E5FF">02</text>
 
-        <rect x="36" y="74" width="132" height="30" rx="8" fill="#171025" stroke="#00E5FF" stroke-opacity=".4"/>
-        <text x="44" y="88" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#F2EFFF">new card: 7 &#9830;</text>
-        <text x="44" y="98" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#AAA1C4">ready to play</text>
+    <rect x="32" y="146" width="576" height="164" rx="10" fill="#0F081B" stroke="#241044"/>
+    <rect x="32" y="146" width="576" height="28" rx="10" fill="#171025"/>
+    <rect x="32" y="166" width="576" height="8" fill="#171025"/>
+    <circle cx="48" cy="160" r="4" fill="#FF2DAA"/>
+    <circle cx="60" cy="160" r="4" fill="#FF9B54"/>
+    <circle cx="72" cy="160" r="4" fill="#00E5FF"/>
+    <text x="86" y="163" font-family="Consolas, 'Courier New', monospace" font-size="8" letter-spacing="1.5" fill="#AAA1C4">EXES_BOT // SESSION 03</text>
+    <circle cx="530" cy="160" r="2.5" fill="#00E5FF"/>
+    <text x="540" y="163" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#00E5FF">online</text>
 
-        <rect x="104" y="112" width="116" height="24" rx="8" fill="#241044"/>
-        <text x="212" y="127" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#F2EFFF">&gt; /play</text>
+    <rect x="46" y="190" width="196" height="32" rx="8" fill="#171025" stroke="#00E5FF" stroke-opacity=".4"/>
+    <text x="54" y="204" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#F2EFFF">new card: 7 &#9830;</text>
+    <text x="54" y="215" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#AAA1C4">ready to play</text>
 
-        <rect x="36" y="144" width="152" height="44" rx="8" fill="#171025" stroke="#00E5FF" stroke-opacity=".4"/>
-        <text x="44" y="158" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#F2EFFF">hp 87 -&gt; 64</text>
-        <text x="44" y="168" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#AAA1C4">enemy turn...</text>
-        <text x="44" y="180" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#FF2DAA">&#9830; draw a card</text>
+    <rect x="150" y="230" width="128" height="26" rx="8" fill="#241044"/>
+    <text x="270" y="246" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#F2EFFF">&gt; /play</text>
 
-        <rect x="36" y="196" width="44" height="20" rx="10" fill="#171025"/>
-        <circle cx="48" cy="206" r="2.5" fill="#AAA1C4"/>
-        <circle cx="56" cy="206" r="2.5" fill="#AAA1C4"/>
-        <circle cx="64" cy="206" r="2.5" fill="#AAA1C4"/>
+    <rect x="46" y="264" width="52" height="22" rx="11" fill="#171025"/>
+    <circle cx="59" cy="275" r="2.5" fill="#AAA1C4"/>
+    <circle cx="68" cy="275" r="2.5" fill="#AAA1C4"/>
+    <circle cx="77" cy="275" r="2.5" fill="#AAA1C4"/>
 
-        <circle cx="212" cy="222" r="15" fill="#10091D" stroke="#00E5FF"/>
-        <path d="M205 227 L219 220 L208 216 Z" fill="#00E5FF"/>
+    <line x1="386" y1="182" x2="386" y2="294" stroke="#241044" stroke-dasharray="3 4"/>
 
-        <text x="128" y="268" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="2" fill="#AAA1C4">grammY / D1 / WORKERS</text>
-      </g>
-    </g>
-    <rect x="356" y="28" width="256" height="284" rx="10" fill="none" stroke="#241044"/>
+    <path d="M404 232 H520" stroke="#00E5FF" stroke-opacity=".5" stroke-dasharray="4 4" fill="none"/>
+    <path d="M404 252 H500" stroke="#00E5FF" stroke-opacity=".3" stroke-dasharray="4 4" fill="none"/>
+    <circle cx="544" cy="222" r="18" fill="#10091D" stroke="#00E5FF"/>
+    <path d="M536 228 L552 220 L540 216 Z" fill="#00E5FF"/>
+
+    <text x="404" y="214" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.5" fill="#AAA1C4">TLS // OK</text>
+    <text x="404" y="274" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.5" fill="#AAA1C4">D1 // LINKED</text>
+    <text x="404" y="286" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.5" fill="#C900FF">AI // READY</text>
+
+    <rect x="480" y="270" width="112" height="26" rx="13" fill="#171025" stroke="#00E5FF" stroke-width="1.5"/>
+    <text x="536" y="287" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="8" letter-spacing="1.5" fill="#F2EFFF">OPEN BOT &#9656;</text>
+
     <rect x="2" y="2" width="636" height="336" fill="url(#scan)" opacity=".1"/>
     <g stroke="#00E5FF" stroke-opacity=".4" stroke-width="1.5" fill="none">
       <path d="M24 40 V24 H40"/>
@@ -86,19 +78,4 @@
   </g>
 
   <rect x="2" y="2" width="636" height="336" rx="16" fill="none" stroke="url(#edge)" stroke-width="2"/>
-
-  <text x="32" y="46" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#AAA1C4">GA4IGNIDA // 02</text>
-  <text x="608" y="46" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#00E5FF">WORKER</text>
-
-  <text x="32" y="108" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">EXES</text>
-  <text x="32" y="142" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">TELEGRAM BOT</text>
-  <rect x="32" y="156" width="96" height="3" fill="#00E5FF"/>
-
-  <text x="32" y="186" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2.5" fill="#00E5FF">TELEGRAM BOT</text>
-
-  <text x="32" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAA1C4">grammY, Cloudflare Workers,</text>
-  <text x="32" y="236" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAA1C4">D1 и AI-интеграции.</text>
-
-  <rect x="32" y="270" width="150" height="34" rx="17" fill="#171025" stroke="#00E5FF" stroke-width="1.5"/>
-  <text x="107" y="292" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2" fill="#F2EFFF">OPEN BOT &#9656;</text>
 </svg>

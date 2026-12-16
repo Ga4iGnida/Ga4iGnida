@@ -14,89 +14,92 @@
       <stop offset=".45" stop-color="#F2EFFF"/>
       <stop offset="1" stop-color="#C900FF"/>
     </linearGradient>
-    <linearGradient id="scene" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#171025"/>
-      <stop offset="1" stop-color="#0B0616"/>
-    </linearGradient>
     <radialGradient id="glow" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#C900FF" stop-opacity=".22"/>
+      <stop offset="0" stop-color="#C900FF" stop-opacity=".2"/>
       <stop offset="1" stop-color="#C900FF" stop-opacity="0"/>
     </radialGradient>
     <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse">
       <rect width="6" height="3" fill="#000" opacity=".5"/>
     </pattern>
     <clipPath id="frame"><rect x="2" y="2" width="636" height="336" rx="16"/></clipPath>
-    <clipPath id="sceneclip"><rect x="356" y="28" width="256" height="284" rx="10"/></clipPath>
   </defs>
 
   <rect x="2" y="2" width="636" height="336" rx="16" fill="url(#bg)"/>
 
   <g clip-path="url(#frame)">
-    <g clip-path="url(#sceneclip)">
-      <rect x="356" y="28" width="256" height="284" fill="url(#scene)"/>
-      <g transform="translate(356 28)">
-        <g stroke="#C900FF" stroke-opacity=".06">
-          <line x1="64" y1="0" x2="64" y2="284"/>
-          <line x1="128" y1="0" x2="128" y2="284"/>
-          <line x1="192" y1="0" x2="192" y2="284"/>
-          <line x1="0" y1="71" x2="256" y2="71"/>
-          <line x1="0" y1="142" x2="256" y2="142"/>
-          <line x1="0" y1="213" x2="256" y2="213"/>
-        </g>
-        <ellipse cx="128" cy="150" rx="150" ry="110" fill="url(#glow)"/>
+    <ellipse cx="320" cy="160" rx="320" ry="180" fill="url(#glow)" opacity=".7"/>
 
-        <rect x="20" y="22" width="216" height="240" rx="8" fill="#0F081B" stroke="#241044"/>
-        <rect x="20" y="22" width="216" height="30" rx="8" fill="#171025"/>
-        <rect x="20" y="44" width="216" height="8" fill="#171025"/>
-        <text x="32" y="42" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="2" fill="#F2EFFF">MY GUIDES</text>
-        <rect x="192" y="32" width="32" height="12" rx="6" fill="#241044"/>
-        <text x="208" y="41" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#C900FF">921</text>
+    <text x="32" y="50" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">DOTA 2</text>
+    <text x="32" y="84" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">GUIDE CLEANER</text>
+    <text x="32" y="106" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="2.5" fill="#00E5FF">USERSCRIPT // TAMPERMONKEY</text>
+    <text x="608" y="46" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#C900FF">04</text>
 
-        <g>
-          <rect x="30" y="60" width="196" height="20" rx="3" fill="#171025"/>
-          <rect x="36" y="67" width="7" height="7" rx="1" fill="none" stroke="#AAA1C4"/>
-          <rect x="50" y="67" width="104" height="4" rx="2" fill="#AAA1C4"/>
-          <text x="218" y="74" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#AAA1C4">&#10003;</text>
-        </g>
-        <g>
-          <rect x="30" y="84" width="196" height="20" rx="3" fill="#171025" stroke="#C900FF"/>
-          <rect x="36" y="91" width="7" height="7" rx="1" fill="#C900FF"/>
-          <rect x="50" y="91" width="104" height="4" rx="2" fill="#F2EFFF"/>
-          <text x="166" y="98" font-family="Consolas, 'Courier New', monospace" font-size="5.5" fill="#FF2DAA">REMOVING...</text>
-          <text x="218" y="98" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#FF2DAA">&#10005;</text>
-        </g>
-        <g>
-          <rect x="30" y="108" width="196" height="20" rx="3" fill="#171025"/>
-          <rect x="36" y="115" width="7" height="7" rx="1" fill="none" stroke="#AAA1C4"/>
-          <rect x="50" y="115" width="104" height="4" rx="2" fill="#AAA1C4"/>
-          <text x="218" y="122" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#FF2DAA">&#10005;</text>
-        </g>
-        <g>
-          <rect x="30" y="132" width="196" height="20" rx="3" fill="#171025"/>
-          <rect x="36" y="139" width="7" height="7" rx="1" fill="none" stroke="#AAA1C4"/>
-          <rect x="50" y="139" width="104" height="4" rx="2" fill="#AAA1C4"/>
-          <text x="218" y="146" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#FF2DAA">&#10005;</text>
-        </g>
-        <g>
-          <rect x="30" y="156" width="196" height="20" rx="3" fill="#171025"/>
-          <rect x="36" y="163" width="7" height="7" rx="1" fill="none" stroke="#AAA1C4"/>
-          <rect x="50" y="163" width="104" height="4" rx="2" fill="#AAA1C4"/>
-          <text x="218" y="170" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#AAA1C4">&#10003;</text>
-        </g>
-
-        <rect x="30" y="196" width="196" height="8" rx="4" fill="#241044"/>
-        <rect x="30" y="196" width="118" height="8" rx="4" fill="#C900FF"/>
-        <text x="30" y="220" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.5" fill="#AAA1C4">128 / 921 CLEANED</text>
-
-        <g stroke="#FF2DAA" stroke-width="1.5" fill="none">
-          <path d="M190 222 H214"/>
-          <path d="M194 222 V234 H210 V222"/>
-          <path d="M199 222 V219 H205 V222"/>
-          <path d="M199 226 V230 M204 226 V230"/>
-        </g>
-      </g>
+    <g>
+      <rect x="32" y="128" width="54" height="54" rx="6" fill="#171025" stroke="#241044"/>
+      <path d="M52 172 L68 140 M52 140 L68 172" stroke="#FF2DAA" stroke-width="2.5"/>
+      <rect x="94" y="128" width="54" height="54" rx="6" fill="#171025" stroke="#241044"/>
+      <path d="M121 140 L133 148 V162 L121 170 L109 162 V148 Z" fill="none" stroke="#00E5FF" stroke-width="2"/>
+      <rect x="156" y="128" width="54" height="54" rx="6" fill="#171025" stroke="#241044"/>
+      <path d="M176 144 H190 V158 A7 7 0 0 1 176 158 Z" fill="none" stroke="#C900FF" stroke-width="2"/>
+      <rect x="180" y="140" width="6" height="5" fill="#C900FF"/>
+      <rect x="32" y="190" width="54" height="54" rx="6" fill="#171025" stroke="#241044"/>
+      <rect x="48" y="204" width="22" height="26" rx="2" fill="none" stroke="#FF9B54" stroke-width="2"/>
+      <line x1="53" y1="212" x2="65" y2="212" stroke="#FF9B54" stroke-width="1.5"/>
+      <line x1="53" y1="218" x2="65" y2="218" stroke="#FF9B54" stroke-width="1.5"/>
+      <rect x="94" y="190" width="54" height="54" rx="6" fill="#171025" stroke="#241044"/>
+      <rect x="116" y="202" width="10" height="10" transform="rotate(45 121 207)" fill="none" stroke="#00E5FF" stroke-width="2"/>
+      <rect x="156" y="190" width="54" height="54" rx="6" fill="#171025" stroke="#241044"/>
+      <circle cx="183" cy="210" r="7" fill="none" stroke="#FF2DAA" stroke-width="2"/>
+      <line x1="183" y1="217" x2="183" y2="228" stroke="#FF2DAA" stroke-width="2"/>
+      <line x1="177" y1="224" x2="183" y2="228" stroke="#FF2DAA" stroke-width="1.5"/>
     </g>
-    <rect x="356" y="28" width="256" height="284" rx="10" fill="none" stroke="#241044"/>
+
+    <rect x="228" y="124" width="380" height="146" rx="8" fill="#0F081B" stroke="#241044"/>
+    <rect x="228" y="124" width="380" height="24" rx="8" fill="#171025"/>
+    <rect x="228" y="140" width="380" height="8" fill="#171025"/>
+    <text x="240" y="140" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="2" fill="#F2EFFF">SUBSCRIPTIONS</text>
+    <rect x="548" y="130" width="44" height="12" rx="6" fill="#241044"/>
+    <text x="570" y="139" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#C900FF">921</text>
+
+    <g>
+      <rect x="238" y="158" width="360" height="18" rx="3" fill="#171025"/>
+      <rect x="244" y="163" width="8" height="8" rx="1" fill="none" stroke="#AAA1C4"/>
+      <rect x="258" y="164" width="120" height="4" rx="2" fill="#AAA1C4"/>
+      <text x="590" y="172" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#AAA1C4">&#10003;</text>
+    </g>
+    <g>
+      <rect x="238" y="180" width="360" height="18" rx="3" fill="#171025" stroke="#C900FF"/>
+      <rect x="244" y="185" width="8" height="8" rx="1" fill="#C900FF"/>
+      <rect x="258" y="186" width="120" height="4" rx="2" fill="#F2EFFF"/>
+      <text x="470" y="194" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#FF2DAA">REMOVING...</text>
+      <text x="590" y="194" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#FF2DAA">&#10005;</text>
+    </g>
+    <g>
+      <rect x="238" y="202" width="360" height="18" rx="3" fill="#171025"/>
+      <rect x="244" y="207" width="8" height="8" rx="1" fill="none" stroke="#AAA1C4"/>
+      <rect x="258" y="208" width="120" height="4" rx="2" fill="#AAA1C4"/>
+      <text x="590" y="216" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#FF2DAA">&#10005;</text>
+    </g>
+    <g>
+      <rect x="238" y="224" width="360" height="18" rx="3" fill="#171025"/>
+      <rect x="244" y="229" width="8" height="8" rx="1" fill="none" stroke="#AAA1C4"/>
+      <rect x="258" y="230" width="120" height="4" rx="2" fill="#AAA1C4"/>
+      <text x="590" y="238" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#FF2DAA">&#10005;</text>
+    </g>
+
+    <rect x="238" y="250" width="250" height="8" rx="4" fill="#241044"/>
+    <rect x="238" y="250" width="142" height="8" rx="4" fill="#C900FF"/>
+    <text x="238" y="266" font-family="Consolas, 'Courier New', monospace" font-size="6.5" letter-spacing="1.5" fill="#AAA1C4">128 / 921 CLEANED</text>
+    <g stroke="#FF2DAA" stroke-width="1.5" fill="none">
+      <path d="M548 250 H576"/>
+      <path d="M553 250 V264 H571 V250"/>
+      <path d="M558 250 V246 H566 V250"/>
+      <path d="M559 255 V259 M565 255 V259"/>
+    </g>
+
+    <rect x="32" y="286" width="158" height="32" rx="16" fill="#171025" stroke="#C900FF" stroke-width="1.5"/>
+    <text x="111" y="307" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="2" fill="#F2EFFF">REPOSITORY &#9656;</text>
+
     <rect x="2" y="2" width="636" height="336" fill="url(#scan)" opacity=".1"/>
     <g stroke="#00E5FF" stroke-opacity=".4" stroke-width="1.5" fill="none">
       <path d="M24 40 V24 H40"/>
@@ -105,19 +108,4 @@
   </g>
 
   <rect x="2" y="2" width="636" height="336" rx="16" fill="none" stroke="url(#edge)" stroke-width="2"/>
-
-  <text x="32" y="46" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#AAA1C4">GA4IGNIDA // 04</text>
-  <text x="608" y="46" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#C900FF">SCRIPT</text>
-
-  <text x="32" y="108" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">DOTA 2 GUIDE</text>
-  <text x="32" y="142" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">CLEANER</text>
-  <rect x="32" y="156" width="96" height="3" fill="#C900FF"/>
-
-  <text x="32" y="186" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2.5" fill="#00E5FF">USERSCRIPT</text>
-
-  <text x="32" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAA1C4">Массовая очистка подписок</text>
-  <text x="32" y="236" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAA1C4">на гайды Steam Workshop.</text>
-
-  <rect x="32" y="270" width="158" height="34" rx="17" fill="#171025" stroke="#C900FF" stroke-width="1.5"/>
-  <text x="111" y="292" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2" fill="#F2EFFF">REPOSITORY &#9656;</text>
 </svg>

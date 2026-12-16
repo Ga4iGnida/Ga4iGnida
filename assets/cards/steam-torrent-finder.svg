@@ -14,13 +14,13 @@
       <stop offset=".45" stop-color="#F2EFFF"/>
       <stop offset="1" stop-color="#FF9B54"/>
     </linearGradient>
-    <linearGradient id="scene" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#171025"/>
-      <stop offset="1" stop-color="#0B0616"/>
-    </linearGradient>
     <linearGradient id="thumb" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FF9B54"/>
       <stop offset="1" stop-color="#C900FF"/>
+    </linearGradient>
+    <linearGradient id="thumb2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#241044"/>
     </linearGradient>
     <radialGradient id="glow" cx=".5" cy=".5" r=".5">
       <stop offset="0" stop-color="#FF9B54" stop-opacity=".2"/>
@@ -30,88 +30,71 @@
       <rect width="6" height="3" fill="#000" opacity=".5"/>
     </pattern>
     <clipPath id="frame"><rect x="2" y="2" width="636" height="336" rx="16"/></clipPath>
-    <clipPath id="sceneclip"><rect x="356" y="28" width="256" height="284" rx="10"/></clipPath>
   </defs>
 
   <rect x="2" y="2" width="636" height="336" rx="16" fill="url(#bg)"/>
 
   <g clip-path="url(#frame)">
-    <g clip-path="url(#sceneclip)">
-      <rect x="356" y="28" width="256" height="284" fill="url(#scene)"/>
-      <g transform="translate(356 28)">
-        <g stroke="#FF9B54" stroke-opacity=".06">
-          <line x1="64" y1="0" x2="64" y2="284"/>
-          <line x1="128" y1="0" x2="128" y2="284"/>
-          <line x1="192" y1="0" x2="192" y2="284"/>
-          <line x1="0" y1="71" x2="256" y2="71"/>
-          <line x1="0" y1="142" x2="256" y2="142"/>
-          <line x1="0" y1="213" x2="256" y2="213"/>
-        </g>
-        <ellipse cx="128" cy="150" rx="150" ry="110" fill="url(#glow)"/>
+    <ellipse cx="470" cy="170" rx="240" ry="180" fill="url(#glow)" opacity=".7"/>
 
-        <rect x="14" y="20" width="228" height="244" rx="8" fill="#0F081B" stroke="#241044"/>
-        <rect x="14" y="20" width="228" height="22" rx="8" fill="#171025"/>
-        <rect x="14" y="34" width="228" height="8" fill="#171025"/>
-        <circle cx="26" cy="31" r="2" fill="#FF2DAA"/>
-        <circle cx="34" cy="31" r="2" fill="#FF9B54"/>
-        <circle cx="42" cy="31" r="2" fill="#00E5FF"/>
-        <rect x="54" y="26" width="150" height="10" rx="5" fill="#0F081B"/>
+    <text x="32" y="46" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#FF9B54">03</text>
+    <text x="32" y="102" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">STEAM TORRENT</text>
+    <text x="32" y="136" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">FINDER</text>
+    <rect x="32" y="150" width="96" height="3" fill="#FF9B54"/>
 
-        <g>
-          <rect x="22" y="58" width="16" height="16" rx="4" fill="#171025" stroke="#FF9B54" stroke-opacity=".7"/>
-          <rect x="27" y="63" width="6" height="6" fill="#FF9B54"/>
-          <rect x="22" y="82" width="16" height="16" rx="4" fill="#171025"/>
-          <rect x="27" y="87" width="6" height="6" fill="#AAA1C4"/>
-          <rect x="22" y="106" width="16" height="16" rx="4" fill="#171025"/>
-          <rect x="27" y="111" width="6" height="6" fill="#AAA1C4"/>
-          <rect x="22" y="130" width="16" height="16" rx="4" fill="#171025"/>
-          <rect x="27" y="135" width="6" height="6" fill="#AAA1C4"/>
-        </g>
+    <text x="32" y="180" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2.5" fill="#00E5FF">CHROMIUM EXTENSION</text>
 
-        <text x="60" y="66" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="2" fill="#AAA1C4">LIBRARY</text>
+    <rect x="32" y="202" width="272" height="36" rx="18" fill="#171025" stroke="#FF9B54" stroke-opacity=".7"/>
+    <circle cx="52" cy="220" r="6" fill="none" stroke="#FF9B54"/>
+    <line x1="56" y1="224" x2="61" y2="229" stroke="#FF9B54"/>
+    <text x="70" y="224" font-family="Consolas, 'Courier New', monospace" font-size="8" letter-spacing="1" fill="#AAA1C4">search: elden ring</text>
+    <rect x="196" y="214" width="4" height="12" fill="#00E5FF"/>
 
-        <rect x="60" y="74" width="170" height="18" rx="9" fill="#171025" stroke="#FF9B54" stroke-opacity=".6"/>
-        <circle cx="70" cy="83" r="4" fill="none" stroke="#FF9B54"/>
-        <line x1="73" y1="86" x2="76" y2="89" stroke="#FF9B54"/>
-        <text x="82" y="86" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#AAA1C4">find game...</text>
+    <rect x="32" y="272" width="158" height="32" rx="16" fill="#171025" stroke="#FF9B54" stroke-width="1.5"/>
+    <text x="111" y="293" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="2" fill="#F2EFFF">REPOSITORY &#9656;</text>
 
-        <g>
-          <rect x="60" y="102" width="170" height="18" rx="3" fill="#171025"/>
-          <rect x="64" y="105" width="12" height="12" rx="2" fill="url(#thumb)"/>
-          <rect x="80" y="107" width="70" height="4" rx="2" fill="#AAA1C4"/>
-          <rect x="80" y="113" width="40" height="3" rx="1.5" fill="#241044"/>
-          <text x="220" y="114" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#FF9B54">&#9660;</text>
-        </g>
-        <g>
-          <rect x="60" y="126" width="170" height="18" rx="3" fill="#171025" stroke="#FF9B54"/>
-          <rect x="64" y="129" width="12" height="12" rx="2" fill="url(#thumb)"/>
-          <rect x="80" y="131" width="70" height="4" rx="2" fill="#F2EFFF"/>
-          <rect x="80" y="137" width="40" height="3" rx="1.5" fill="#241044"/>
-          <rect x="196" y="130" width="30" height="10" rx="5" fill="#FF9B54"/>
-          <text x="211" y="137" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="5.5" fill="#090510">FOUND</text>
-        </g>
-        <g>
-          <rect x="60" y="150" width="170" height="18" rx="3" fill="#171025"/>
-          <rect x="64" y="153" width="12" height="12" rx="2" fill="url(#thumb)"/>
-          <rect x="80" y="155" width="70" height="4" rx="2" fill="#AAA1C4"/>
-          <rect x="80" y="161" width="40" height="3" rx="1.5" fill="#241044"/>
-          <text x="220" y="162" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#FF9B54">&#9660;</text>
-        </g>
-        <g>
-          <rect x="60" y="174" width="170" height="18" rx="3" fill="#171025"/>
-          <rect x="64" y="177" width="12" height="12" rx="2" fill="url(#thumb)"/>
-          <rect x="80" y="179" width="70" height="4" rx="2" fill="#AAA1C4"/>
-          <rect x="80" y="185" width="40" height="3" rx="1.5" fill="#241044"/>
-          <text x="220" y="186" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#FF9B54">&#9660;</text>
-        </g>
+    <rect x="324" y="28" width="284" height="284" rx="10" fill="#0F081B" stroke="#241044"/>
+    <text x="340" y="50" font-family="Consolas, 'Courier New', monospace" font-size="8" letter-spacing="2" fill="#AAA1C4">RESULTS // 4</text>
+    <line x1="340" y1="58" x2="592" y2="58" stroke="#241044"/>
 
-        <circle cx="206" cy="228" r="14" fill="#10091D" stroke="#FF9B54"/>
-        <path d="M206 220 V232 M200 227 L206 233 L212 227" fill="none" stroke="#FF9B54" stroke-width="1.5"/>
-        <text x="14" y="228" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.5" fill="#AAA1C4">3 RELEASES</text>
-        <text x="14" y="242" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.5" fill="#00E5FF">MANIFEST V3</text>
-      </g>
+    <g>
+      <rect x="340" y="68" width="252" height="32" rx="4" fill="#171025"/>
+      <rect x="346" y="74" width="20" height="20" rx="2" fill="url(#thumb)"/>
+      <rect x="374" y="78" width="92" height="5" rx="2.5" fill="#AAA1C4"/>
+      <rect x="374" y="88" width="56" height="4" rx="2" fill="#241044"/>
+      <text x="584" y="88" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#FF9B54">&#9660;</text>
     </g>
-    <rect x="356" y="28" width="256" height="284" rx="10" fill="none" stroke="#241044"/>
+    <g>
+      <rect x="340" y="108" width="252" height="42" rx="4" fill="#171025" stroke="#FF9B54"/>
+      <rect x="346" y="114" width="20" height="20" rx="2" fill="url(#thumb)"/>
+      <rect x="374" y="118" width="92" height="5" rx="2.5" fill="#F2EFFF"/>
+      <rect x="374" y="128" width="120" height="5" rx="2.5" fill="#241044"/>
+      <rect x="374" y="128" width="84" height="5" rx="2.5" fill="#FF2DAA"/>
+      <text x="584" y="132" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6.5" fill="#FF9B54">62%</text>
+      <text x="584" y="120" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="6" fill="#00E5FF">DOWNLOADING</text>
+    </g>
+    <g>
+      <rect x="340" y="158" width="252" height="32" rx="4" fill="#171025"/>
+      <rect x="346" y="164" width="20" height="20" rx="2" fill="url(#thumb2)"/>
+      <rect x="374" y="168" width="92" height="5" rx="2.5" fill="#AAA1C4"/>
+      <rect x="374" y="178" width="56" height="4" rx="2" fill="#241044"/>
+      <text x="584" y="178" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#FF9B54">&#9660;</text>
+    </g>
+    <g>
+      <rect x="340" y="198" width="252" height="32" rx="4" fill="#171025"/>
+      <rect x="346" y="204" width="20" height="20" rx="2" fill="url(#thumb)"/>
+      <rect x="374" y="208" width="92" height="5" rx="2.5" fill="#AAA1C4"/>
+      <rect x="374" y="218" width="56" height="4" rx="2" fill="#241044"/>
+      <text x="584" y="218" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" fill="#FF9B54">&#9660;</text>
+    </g>
+
+    <g>
+      <path d="M342 258 V274 H356 V258" fill="none" stroke="#00E5FF" stroke-width="2"/>
+      <path d="M338 274 H360" stroke="#00E5FF" stroke-width="2"/>
+      <text x="370" y="268" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.5" fill="#00E5FF">MAGNET LINK: READY</text>
+    </g>
+    <text x="340" y="296" font-family="Consolas, 'Courier New', monospace" font-size="6.5" letter-spacing="1.5" fill="#6E6390">MANIFEST V3 // NO PAGE RELOAD</text>
+
     <rect x="2" y="2" width="636" height="336" fill="url(#scan)" opacity=".1"/>
     <g stroke="#00E5FF" stroke-opacity=".4" stroke-width="1.5" fill="none">
       <path d="M24 40 V24 H40"/>
@@ -120,19 +103,4 @@
   </g>
 
   <rect x="2" y="2" width="636" height="336" rx="16" fill="none" stroke="url(#edge)" stroke-width="2"/>
-
-  <text x="32" y="46" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#AAA1C4">GA4IGNIDA // 03</text>
-  <text x="608" y="46" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="3" fill="#FF9B54">EXTENSION</text>
-
-  <text x="32" y="108" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">STEAM TORRENT</text>
-  <text x="32" y="142" font-family="'Arial Black', Arial, sans-serif" font-size="28" font-weight="900" font-style="italic" fill="url(#chrome)">FINDER</text>
-  <rect x="32" y="156" width="96" height="3" fill="#FF9B54"/>
-
-  <text x="32" y="186" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2.5" fill="#00E5FF">CHROMIUM EXTENSION</text>
-
-  <text x="32" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAA1C4">Поиск игровых релизов прямо</text>
-  <text x="32" y="236" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAA1C4">со страницы Steam.</text>
-
-  <rect x="32" y="270" width="158" height="34" rx="17" fill="#171025" stroke="#FF9B54" stroke-width="1.5"/>
-  <text x="111" y="292" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2" fill="#F2EFFF">REPOSITORY &#9656;</text>
 </svg>
