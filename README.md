@@ -4,20 +4,20 @@
 
 <div align="center">
 
-# `GA4IGNIDA.exe`
+# GA4IGNIDA
 
 ### AI-FIRST BUILDER · INDIE PROJECTS · DIGITAL EXPERIMENTS
 
 **Turning ideas into things that actually run.**
 
-[![GitHub](https://img.shields.io/badge/GITHUB-Ga4iGnida-17102f?style=for-the-badge&logo=github&logoColor=ff4fd8)](https://github.com/Ga4iGnida)
-[![Boosty](https://img.shields.io/badge/SUPPORT-BOOSTY-17102f?style=for-the-badge&logo=buymeacoffee&logoColor=ffd166)](https://boosty.to/ga4ignida)
+[![GitHub](https://img.shields.io/badge/GITHUB-Ga4iGnida-17102f?style=for-the-badge&logo=github&logoColor=ff4fd8&labelColor=0d0619)](https://github.com/Ga4iGnida)
+[![Boosty](https://img.shields.io/badge/SUPPORT-BOOSTY-17102f?style=for-the-badge&logo=buymeacoffee&logoColor=ffd166&labelColor=0d0619)](https://boosty.to/ga4ignida)
 
 </div>
 
 ---
 
-## `01 / SELECTED PROJECTS`
+## 01 / SELECTED PROJECTS
 
 <table>
   <tr>
@@ -66,7 +66,7 @@
 
 ---
 
-## `02 / THE TOOLKIT`
+## 02 / THE TOOLKIT
 
 <div align="center">
 
@@ -81,13 +81,13 @@
 
 AI is my main development multiplier: I use coding agents for planning, implementation, testing and iteration. I focus on product direction, architecture and getting projects shipped.
 
-## `03 / TRANSMISSION`
+## 03 / TRANSMISSION
 
 **Have an interesting idea or want to support an indie project?**
 
 <div align="center">
 
-[![Boosty](https://img.shields.io/badge/TRANSMIT_SUPPORT-BOOSTY-17102f?style=for-the-badge&logo=buymeacoffee&logoColor=ffd166)](https://boosty.to/ga4ignida)
+[![Boosty](https://img.shields.io/badge/TRANSMIT_SUPPORT-BOOSTY-17102f?style=for-the-badge&logo=buymeacoffee&logoColor=ffd166&labelColor=0d0619)](https://boosty.to/ga4ignida)
 
 <sub>MADE AFTER DARK · POWERED BY AI · BUILT WITH CURIOSITY</sub>
 
