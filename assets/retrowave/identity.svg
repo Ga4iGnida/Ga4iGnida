@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="GA4IGNIDA — AI-first builder, indie projects, digital experiments">
+<defs><linearGradient id="word" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F1EAF8"/><stop offset=".48" stop-color="#E8D7F1"/><stop offset="1" stop-color="#F1A5C4"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D978A8"/><stop offset=".52" stop-color="#9E83C7"/><stop offset="1" stop-color="#7FCBD6"/></linearGradient></defs>
+<text x="600" y="68" text-anchor="middle" fill="url(#word)" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="5">GA4IGNIDA</text>
+<path d="M420 86 H780" stroke="url(#line)" stroke-width="2"/>
+<text x="600" y="116" text-anchor="middle" fill="#BBAECF" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">AI-FIRST BUILDER  ·  INDIE PROJECTS  ·  DIGITAL EXPERIMENTS</text>
+</svg>

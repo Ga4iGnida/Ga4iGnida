@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="05  /  GAME LOCALIZATION: BIG DIG RU  — 921 translated strings, installer and safe rollback.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#130D27"/>
+      <stop offset=".58" stop-color="#100A20"/>
+      <stop offset="1" stop-color="#090715"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC27C"/>
+      <stop offset=".52" stop-color="#FF72A8"/>
+      <stop offset="1" stop-color="#B45BD6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8B47D" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#7E78D9" stop-opacity=".2"/>
+    </linearGradient>
+    <radialGradient id="atmosphere">
+      <stop offset="0" stop-color="#E8B47D" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#E8B47D" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="318" rx="13"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <ellipse cx="955" cy="142" rx="340" ry="230" fill="url(#atmosphere)"/>
+    <circle cx="962" cy="125" r="118" fill="url(#sun)" opacity=".72"/>
+    <g fill="#160D2A" opacity=".8">
+      <rect x="842" y="100" width="240" height="5"/>
+      <rect x="835" y="119" width="254" height="6"/>
+      <rect x="844" y="140" width="236" height="7"/>
+      <rect x="862" y="164" width="202" height="8"/>
+    </g>
+    <path d="M650 220 L746 176 L809 202 L889 160 L954 206 L1030 174 L1110 213 L1200 181 V320 H650Z" fill="#211538" opacity=".94"/>
+    <path d="M760 219 L842 192 L901 214 L976 183 L1058 220 L1135 192 L1200 219 V320 H760Z" fill="#17112D"/>
+    <g fill="#2B1A43" opacity=".75">
+      <rect x="1008" y="160" width="19" height="60"/><rect x="1032" y="145" width="25" height="75"/>
+      <rect x="1063" y="174" width="17" height="46"/><rect x="1084" y="132" width="22" height="88"/>
+      <rect x="1111" y="166" width="18" height="54"/><rect x="1135" y="151" width="26" height="69"/>
+    </g>
+    <line x1="650" y1="220" x2="1200" y2="220" stroke="#E8B47D" stroke-opacity=".46" stroke-width="1.5"/>
+    <g stroke="#E8B47D" stroke-opacity=".16" stroke-width="1">
+      <path d="M925 220 L690 320 M925 220 L790 320 M925 220 L880 320 M925 220 L970 320 M925 220 L1060 320 M925 220 L1150 320"/>
+      <path d="M650 235 H1200 M650 253 H1200 M650 276 H1200 M650 304 H1200"/>
+    </g>
+    <g opacity=".95">
+  <g transform="translate(755 47)">
+    <path d="M10 217 L92 104 L155 152 L218 63 L286 139 L360 84 L463 217Z" fill="#23173C"/>
+    <path d="M48 217 L129 150 L188 185 L251 113 L320 174 L384 132 L448 217Z" fill="#39234C"/>
+    <path d="M10 217 L92 104 L155 152 L218 63 L286 139 L360 84 L463 217" fill="none" stroke="#D18CA8" stroke-opacity=".72" stroke-width="2"/>
+    <g fill="#E8AE79">
+      <path d="M85 180 L106 135 L127 180Z"/><path d="M100 180 L125 119 L151 180Z"/>
+      <path d="M298 190 L319 147 L340 190Z"/><path d="M319 190 L345 131 L370 190Z"/>
+    </g>
+    <g fill="#8DD6D5">
+      <path d="M90 180 L106 148 L122 180Z"/><path d="M307 190 L320 161 L333 190Z"/>
+    </g>
+    <path d="M65 225 H470" stroke="#E7A47D" stroke-width="3"/>
+    <path d="M150 225 L190 242 H315 L354 225" fill="none" stroke="#A6799E" stroke-width="4"/>
+    <g fill="#E8AE79"><rect x="180" y="202" width="8" height="8"/><rect x="194" y="213" width="8" height="8"/><rect x="370" y="204" width="8" height="8"/><rect x="383" y="215" width="8" height="8"/></g>
+    <path d="M390 52 L452 104" stroke="#D8C8E1" stroke-width="8" stroke-linecap="round"/>
+    <path d="M378 64 L400 42 L466 97 L444 119Z" fill="none" stroke="#E9B681" stroke-width="8" stroke-linejoin="round"/>
+  </g></g>
+    <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#76618F" stroke-opacity=".48" stroke-width="1.2"/>
+  </g>
+  <rect x="64" y="55" width="4" height="23" rx="2" fill="#E8B47D"/>
+  <text x="82" y="72" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" letter-spacing="3.1" fill="#C5B5D9">05  /  GAME LOCALIZATION</text>
+  <text x="64" y="170" fill="#F5F0FA" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">BIG DIG RU</text>
+  <text x="66" y="208" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#BFB4D0">921 translated strings, installer and safe rollback.</text>
+  <rect x="66" y="265" width="88" height="2" rx="1" fill="url(#accent)"/>
+  <text x="66" y="292" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" letter-spacing="2.2" fill="#E4D9EE">VIEW PROJECT  ↗</text>
+</svg>

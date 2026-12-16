@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-label="OpenCode, DeepSeek, Cloudflare, TypeScript, JavaScript and Godot">
+<rect x="1" y="1" width="1198" height="110" rx="11" fill="#110D20" stroke="#59446F" stroke-opacity=".6"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="1" fill="#EAE2F1">
+<g transform="translate(24 27)"><circle cx="8" cy="28" r="5" fill="#D978A8"/><text x="25" y="34">OPENCODE</text></g>
+<g transform="translate(210 27)"><circle cx="8" cy="28" r="5" fill="#8FCAD6"/><text x="25" y="34">DEEPSEEK</text></g>
+<g transform="translate(390 27)"><circle cx="8" cy="28" r="5" fill="#E8B47D"/><text x="25" y="34">CLOUDFLARE</text></g>
+<g transform="translate(620 27)"><circle cx="8" cy="28" r="5" fill="#8FCAD6"/><text x="25" y="34">TYPESCRIPT</text></g>
+<g transform="translate(835 27)"><circle cx="8" cy="28" r="5" fill="#E8B47D"/><text x="25" y="34">JAVASCRIPT</text></g>
+<g transform="translate(1030 27)"><circle cx="8" cy="28" r="5" fill="#D978A8"/><text x="25" y="34">GODOT</text></g>
+</g></svg>
