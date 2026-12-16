@@ -1,94 +1,87 @@
 <p align="center">
-  <img src="assets/retrowave-banner.png" alt="RetroWave sunset above a neon city" width="100%">
+  <img src="assets/retrowave-banner.png" alt="RetroWave: neon sunset over a city above a perspective grid" width="100%">
 </p>
 
-<div align="center">
+<p align="center">
+  <img src="assets/hero-wordmark.svg" alt="GA4IGNIDA" width="100%">
+</p>
 
-# GA4IGNIDA
+<p align="center">
+  <a href="https://github.com/Ga4iGnida"><img src="assets/btn-github.svg" alt="GitHub profile" height="44"></a>
+  &nbsp;&nbsp;
+  <a href="https://boosty.to/ga4ignida"><img src="assets/btn-boosty.svg" alt="Support on Boosty" height="44"></a>
+</p>
 
-### AI-FIRST BUILDER · INDIE PROJECTS · DIGITAL EXPERIMENTS
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
 
-**Turning ideas into things that actually run.**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-Ga4iGnida-17102f?style=for-the-badge&logo=github&logoColor=ff4fd8&labelColor=0d0619)](https://github.com/Ga4iGnida)
-[![Boosty](https://img.shields.io/badge/SUPPORT-BOOSTY-17102f?style=for-the-badge&logo=buymeacoffee&logoColor=ffd166&labelColor=0d0619)](https://boosty.to/ga4ignida)
-
-</div>
-
----
-
-## 01 / SELECTED PROJECTS
+<p align="center">
+  <img src="assets/section-projects.svg" alt="01 / Selected projects" width="100%">
+</p>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Ga4iGnida/telegram-poop-game"><img src="assets/cards/telegram-poop-game.svg" alt="Tanya vs Exes — HTML5 roguelite" width="100%"></a>
-      <strong><a href="https://github.com/Ga4iGnida/telegram-poop-game">Tanya vs Exes — HTML5 Game</a></strong><br>
-      <sub>Пошаговый карточный roguelite внутри Telegram Mini App.</sub><br>
-      <sub><a href="https://telegram-poop-game.klaksivex.workers.dev/game/">▶ PLAY ONLINE</a> · <a href="https://github.com/Ga4iGnida/telegram-poop-game">SOURCE</a></sub>
+      <a href="https://telegram-poop-game.klaksivex.workers.dev/game/"><img src="assets/cards/telegram-poop-game.svg" alt="Tanya vs Exes - HTML5 card roguelite game" width="100%"></a>
+      <a href="https://github.com/Ga4iGnida/telegram-poop-game"><img src="assets/source-button.svg" alt="Source code" height="26"></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Ga4iGnida/telegram-poop-bot"><img src="assets/cards/telegram-poop-bot.svg" alt="Tanya vs Exes Telegram bot" width="100%"></a>
-      <strong><a href="https://github.com/Ga4iGnida/telegram-poop-bot">Tanya vs Exes — Telegram Bot</a></strong><br>
-      <sub>grammY, Cloudflare Workers, D1 и AI-интеграции.</sub><br>
-      <sub><a href="https://telegram-poop-bot.klaksivex.workers.dev">↗ LIVE WORKER</a> · <a href="https://github.com/Ga4iGnida/telegram-poop-bot">SOURCE</a></sub>
+      <a href="https://telegram-poop-bot.klaksivex.workers.dev"><img src="assets/cards/telegram-poop-bot.svg" alt="Tanya vs Exes Telegram bot" width="100%"></a>
+      <a href="https://github.com/Ga4iGnida/telegram-poop-bot"><img src="assets/source-button.svg" alt="Source code" height="26"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Ga4iGnida/Steam-Torrent-Finder"><img src="assets/cards/steam-torrent-finder.svg" alt="Steam Torrent Finder browser extension" width="100%"></a>
-      <strong><a href="https://github.com/Ga4iGnida/Steam-Torrent-Finder">Steam Torrent Finder</a></strong><br>
-      <sub>Chromium-расширение для поиска игровых релизов со страницы Steam.</sub><br>
-      <sub><a href="https://github.com/Ga4iGnida/Steam-Torrent-Finder">↗ REPOSITORY</a></sub>
+      <a href="https://github.com/Ga4iGnida/Steam-Torrent-Finder"><img src="assets/cards/steam-torrent-finder.svg" alt="Steam Torrent Finder - Chromium extension" width="100%"></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Ga4iGnida/steam-dota-guide-cleaner"><img src="assets/cards/steam-dota-guide-cleaner.svg" alt="Steam Dota 2 Guide Cleaner userscript" width="100%"></a>
-      <strong><a href="https://github.com/Ga4iGnida/steam-dota-guide-cleaner">Steam Dota 2 Guide Cleaner</a></strong><br>
-      <sub>Tampermonkey-скрипт для массовой очистки подписок на гайды.</sub><br>
-      <sub><a href="https://github.com/Ga4iGnida/steam-dota-guide-cleaner">↗ REPOSITORY</a></sub>
+      <a href="https://github.com/Ga4iGnida/steam-dota-guide-cleaner"><img src="assets/cards/steam-dota-guide-cleaner.svg" alt="Steam Dota 2 Guide Cleaner - userscript" width="100%"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Ga4iGnida/bigdig-ru"><img src="assets/cards/bigdig-ru.svg" alt="Big Dig Russian localization" width="100%"></a>
-      <strong><a href="https://github.com/Ga4iGnida/bigdig-ru">Big Dig — Russian Localization</a></strong><br>
-      <sub>Русификатор игры: 921 строка, патчер и безопасный откат.</sub><br>
-      <sub><a href="https://github.com/Ga4iGnida/bigdig-ru">↗ REPOSITORY</a></sub>
+      <a href="https://github.com/Ga4iGnida/bigdig-ru"><img src="assets/cards/bigdig-ru.svg" alt="Big Dig RU - Russian localization" width="100%"></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Ga4iGnida/youtube-old-layout"><img src="assets/cards/youtube-old-layout.svg" alt="YouTube Old Layout userscript" width="100%"></a>
-      <strong><a href="https://github.com/Ga4iGnida/youtube-old-layout">YouTube Old Layout</a></strong><br>
-      <sub>Userscript, возвращающий классическую страницу просмотра YouTube.</sub><br>
-      <sub><a href="https://github.com/Ga4iGnida/youtube-old-layout">↗ REPOSITORY</a></sub>
+      <a href="https://github.com/Ga4iGnida/youtube-old-layout"><img src="assets/cards/youtube-old-layout.svg" alt="YouTube Old Layout - userscript" width="100%"></a>
     </td>
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
 
-## 02 / THE TOOLKIT
+<p align="center">
+  <img src="assets/section-toolkit.svg" alt="02 / The toolkit" width="100%">
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="assets/toolkit-panel.svg" alt="Toolkit: OpenCode, DeepSeek, Cloudflare, TypeScript, JavaScript, Godot" width="100%">
+</p>
 
-![OpenCode](https://img.shields.io/badge/OPENCODE-17102f?style=flat-square&logo=terminal&logoColor=ff4fd8)
-![DeepSeek](https://img.shields.io/badge/DEEPSEEK-17102f?style=flat-square&logo=deepseek&logoColor=00eaff)
-![Cloudflare](https://img.shields.io/badge/CLOUDFLARE-17102f?style=flat-square&logo=cloudflare&logoColor=ffd166)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-17102f?style=flat-square&logo=typescript&logoColor=00eaff)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-17102f?style=flat-square&logo=javascript&logoColor=ffd166)
-![Godot](https://img.shields.io/badge/GODOT-17102f?style=flat-square&logo=godotengine&logoColor=ff4fd8)
+<p align="center">
+  AI is my main development multiplier: I use coding agents for planning, implementation,<br>
+  testing and iteration. I focus on product direction, architecture and getting projects shipped.
+</p>
 
-</div>
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
 
-AI is my main development multiplier: I use coding agents for planning, implementation, testing and iteration. I focus on product direction, architecture and getting projects shipped.
+<p align="center">
+  <img src="assets/section-transmission.svg" alt="03 / Transmission" width="100%">
+</p>
 
-## 03 / TRANSMISSION
+<p align="center">
+  <strong>Have an interesting idea or want to support an indie project?</strong>
+</p>
 
-**Have an interesting idea or want to support an indie project?**
+<p align="center">
+  <a href="https://boosty.to/ga4ignida"><img src="assets/btn-boosty.svg" alt="Support on Boosty" height="44"></a>
+</p>
 
-<div align="center">
-
-[![Boosty](https://img.shields.io/badge/TRANSMIT_SUPPORT-BOOSTY-17102f?style=for-the-badge&logo=buymeacoffee&logoColor=ffd166&labelColor=0d0619)](https://boosty.to/ga4ignida)
-
-<sub>MADE AFTER DARK · POWERED BY AI · BUILT WITH CURIOSITY</sub>
-
-</div>
+<p align="center">
+  <sub>MADE AFTER DARK &#183; POWERED BY AI &#183; BUILT WITH CURIOSITY</sub>
+</p>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="150" viewBox="0 0 640 150" role="img" aria-label="Toolkit: OpenCode, DeepSeek, Cloudflare, TypeScript, JavaScript, Godot">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241044"/>
+      <stop offset=".5" stop-color="#C900FF" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#241044"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="148" rx="16" fill="#10091D" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2">
+    <g>
+      <rect x="14" y="26" width="196" height="40" rx="20" fill="#171025" stroke="#00E5FF" stroke-opacity=".35"/>
+      <rect x="32" y="43" width="7" height="7" transform="rotate(45 35.5 46.5)" fill="#00E5FF"/>
+      <text x="50" y="51" fill="#F2EFFF">OPENCODE</text>
+    </g>
+    <g>
+      <rect x="222" y="26" width="196" height="40" rx="20" fill="#171025" stroke="#C900FF" stroke-opacity=".35"/>
+      <rect x="240" y="43" width="7" height="7" transform="rotate(45 243.5 46.5)" fill="#C900FF"/>
+      <text x="258" y="51" fill="#F2EFFF">DEEPSEEK</text>
+    </g>
+    <g>
+      <rect x="430" y="26" width="196" height="40" rx="20" fill="#171025" stroke="#FF9B54" stroke-opacity=".35"/>
+      <rect x="448" y="43" width="7" height="7" transform="rotate(45 451.5 46.5)" fill="#FF9B54"/>
+      <text x="466" y="51" fill="#F2EFFF">CLOUDFLARE</text>
+    </g>
+    <g>
+      <rect x="14" y="82" width="196" height="40" rx="20" fill="#171025" stroke="#00E5FF" stroke-opacity=".35"/>
+      <rect x="32" y="99" width="7" height="7" transform="rotate(45 35.5 102.5)" fill="#00E5FF"/>
+      <text x="50" y="107" fill="#F2EFFF">TYPESCRIPT</text>
+    </g>
+    <g>
+      <rect x="222" y="82" width="196" height="40" rx="20" fill="#171025" stroke="#FF9B54" stroke-opacity=".35"/>
+      <rect x="240" y="99" width="7" height="7" transform="rotate(45 243.5 102.5)" fill="#FF9B54"/>
+      <text x="258" y="107" fill="#F2EFFF">JAVASCRIPT</text>
+    </g>
+    <g>
+      <rect x="430" y="82" width="196" height="40" rx="20" fill="#171025" stroke="#FF2DAA" stroke-opacity=".35"/>
+      <rect x="448" y="99" width="7" height="7" transform="rotate(45 451.5 102.5)" fill="#FF2DAA"/>
+      <text x="466" y="107" fill="#F2EFFF">GODOT</text>
+    </g>
+  </g>
+</svg>
