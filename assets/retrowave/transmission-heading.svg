@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="62" viewBox="0 0 1200 62" role="img" aria-label="03 — TRANSMISSION">
-<defs><linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E8B47D" stop-opacity=".8"/><stop offset="1" stop-color="#E8B47D" stop-opacity="0"/></linearGradient></defs>
-<text x="4" y="39" fill="#E8B47D" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="2">03</text>
-<text x="62" y="39" fill="#EEE7F5" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600" letter-spacing="2">TRANSMISSION</text>
-<path d="M420 32 H1195" stroke="url(#rule)" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="62" viewBox="0 0 1200 62" role="img" aria-label="Transmission">
+  <defs><linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D978A8" stop-opacity=".85"/><stop offset="1" stop-color="#7FCBD6" stop-opacity=".12"/></linearGradient></defs>
+  <rect x="1" y="1" width="1198" height="60" rx="8" fill="#100A20" stroke="#584269" stroke-opacity=".48"/>
+  <text x="24" y="39" fill="#D978A8" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2">03</text>
+  <text x="72" y="40" fill="#F0E9F5" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" letter-spacing="2">TRANSMISSION</text>
+  <path d="M370 31 H1173" stroke="url(#rule)" stroke-width="1.4"/>
+  <circle cx="1174" cy="31" r="2.5" fill="#7FCBD6"/>
 </svg>
