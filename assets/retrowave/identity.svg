@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="GA4IGNIDA — AI-first builder, indie projects, digital experiments">
-<defs><linearGradient id="word" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F1EAF8"/><stop offset=".48" stop-color="#E8D7F1"/><stop offset="1" stop-color="#F1A5C4"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D978A8"/><stop offset=".52" stop-color="#9E83C7"/><stop offset="1" stop-color="#7FCBD6"/></linearGradient></defs>
-<text x="600" y="68" text-anchor="middle" fill="url(#word)" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="5">GA4IGNIDA</text>
-<path d="M420 86 H780" stroke="url(#line)" stroke-width="2"/>
-<text x="600" y="116" text-anchor="middle" fill="#BBAECF" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">AI-FIRST BUILDER  ·  INDIE PROJECTS  ·  DIGITAL EXPERIMENTS</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#160F29"/><stop offset="1" stop-color="#090715"/></linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F4EAF6"/><stop offset=".55" stop-color="#E9D7EF"/><stop offset="1" stop-color="#EAAACB"/></linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D978A8"/><stop offset=".52" stop-color="#9E83C7"/><stop offset="1" stop-color="#7FCBD6"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="130" rx="10" fill="url(#bg)" stroke="#6D527F" stroke-opacity=".42"/>
+  <circle cx="1020" cy="65" r="95" fill="#D978A8" opacity=".045"/>
+  <circle cx="180" cy="65" r="95" fill="#7FCBD6" opacity=".035"/>
+  <text x="600" y="66" text-anchor="middle" fill="url(#word)" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700" letter-spacing="7">GA4IGNIDA</text>
+  <path d="M398 83 H802" stroke="url(#rule)" stroke-width="1.5" opacity=".85"/>
+  <text x="600" y="111" text-anchor="middle" fill="#BBAECF" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3.6">AI-FIRST BUILDER  ·  INDIE PROJECTS  ·  DIGITAL EXPERIMENTS</text>
 </svg>
