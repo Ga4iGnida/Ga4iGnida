@@ -1,79 +1,86 @@
 <p align="center">
-  <img src="assets/retrowave-banner.png" alt="RetroWave: neon sunset over a city above a perspective grid" width="100%">
+  <img src="assets/retrowave-banner.png" alt="RetroWave sunset over a neon city and perspective grid" width="100%">
+</p>
+
+<h1 align="center">GA4IGNIDA</h1>
+
+<p align="center">
+  <strong>AI-first development · Indie projects · Digital experiments</strong>
 </p>
 
 <p align="center">
-  <img src="assets/hero-wordmark.svg" alt="GA4IGNIDA - AI-first builder, indie projects, digital experiments" width="100%">
+  Turning ideas into things that actually run.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ga4iGnida"><img src="assets/btn-github.svg" alt="GitHub profile" height="44"></a>
-  &nbsp;&nbsp;
-  <a href="https://boosty.to/ga4ignida"><img src="assets/btn-boosty.svg" alt="Support on Boosty" height="44"></a>
+  <a href="https://github.com/Ga4iGnida">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://boosty.to/ga4ignida">Support my work on Boosty</a>
+</p>
+
+---
+
+## Selected work
+
+### 01 — Tanya vs Exes
+
+<p align="center">
+  <a href="https://github.com/Ga4iGnida/telegram-poop-game">
+    <img src="https://raw.githubusercontent.com/Ga4iGnida/telegram-poop-game/master/static/game/assets/bot_cover_v3.jpg" alt="Tanya vs Exes — pixel-art character key visual" width="100%">
+  </a>
+</p>
+
+A Telegram project built around a story-driven HTML5 roguelite. The bot and game run as separate Cloudflare Workers, with persistent progression and server-validated combat.
+
+<p align="center">
+  <strong><a href="https://telegram-poop-game.klaksivex.workers.dev/game/">PLAY THE GAME ↗</a></strong>
+  &nbsp;·&nbsp;
+  <a href="https://telegram-poop-bot.klaksivex.workers.dev">OPEN BOT ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Ga4iGnida/telegram-poop-game">Game source</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Ga4iGnida/telegram-poop-bot">Bot source</a>
+</p>
+
+### 02 — Steam Torrent Finder
+
+<p align="center">
+  <a href="https://github.com/Ga4iGnida/Steam-Torrent-Finder">
+    <img src="https://raw.githubusercontent.com/Ga4iGnida/Steam-Torrent-Finder/main/assets/hero.png" alt="Steam Torrent Finder browser extension preview" width="100%">
+  </a>
+</p>
+
+A Chromium extension that searches multiple game-release sources directly from a Steam game page. Custom trackers, source filters and English/Russian interface.
+
+<p align="center">
+  <a href="https://github.com/Ga4iGnida/Steam-Torrent-Finder">VIEW REPOSITORY ↗</a>
+</p>
+
+---
+
+## More projects
+
+- **[Steam Dota 2 Guide Cleaner](https://github.com/Ga4iGnida/steam-dota-guide-cleaner)** — a Tampermonkey tool for bulk-cleaning old Dota 2 guide subscriptions.
+- **[Big Dig RU](https://github.com/Ga4iGnida/bigdig-ru)** — Russian localization for Big Dig: 921 translated strings, installer and rollback.
+- **[YouTube Old Layout](https://github.com/Ga4iGnida/youtube-old-layout)** — a userscript that restores the classic YouTube watch-page layout.
+
+## The toolkit
+
+**AI & workflow**  
+OpenCode · DeepSeek · coding agents
+
+**Building & shipping**  
+Cloudflare Workers · TypeScript · JavaScript · Godot
+
+AI is my development multiplier. I use coding agents for planning, implementation, testing and iteration. I focus on product direction, architecture and getting projects shipped.
+
+---
+
+<p align="center">
+  <strong>Have an interesting idea?</strong><br>
+  <a href="https://boosty.to/ga4ignida">Support the indie projects on Boosty ↗</a>
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/section-projects.svg" alt="01 / Selected projects" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ga4iGnida/telegram-poop-game"><img src="assets/cards/telegram-poop-game.svg" alt="Tanya vs Exes - HTML5 card roguelite game" width="48.5%"></a>&nbsp;
-  <a href="https://github.com/Ga4iGnida/telegram-poop-bot"><img src="assets/cards/telegram-poop-bot.svg" alt="Tanya vs Exes Telegram bot" width="48.5%"></a><br>
-  <a href="https://telegram-poop-game.klaksivex.workers.dev/game/"><img src="assets/mini-play.svg" alt="Play the game online" width="23%"></a>&nbsp;&nbsp;
-  <a href="https://telegram-poop-bot.klaksivex.workers.dev"><img src="assets/mini-open.svg" alt="Open the Telegram bot" width="23%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ga4iGnida/Steam-Torrent-Finder"><img src="assets/cards/steam-torrent-finder.svg" alt="Steam Torrent Finder - Chromium extension" width="48.5%"></a>&nbsp;
-  <a href="https://github.com/Ga4iGnida/steam-dota-guide-cleaner"><img src="assets/cards/steam-dota-guide-cleaner.svg" alt="Steam Dota 2 Guide Cleaner - userscript" width="48.5%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ga4iGnida/bigdig-ru"><img src="assets/cards/bigdig-ru.svg" alt="Big Dig RU - Russian localization" width="48.5%"></a>&nbsp;
-  <a href="https://github.com/Ga4iGnida/youtube-old-layout"><img src="assets/cards/youtube-old-layout.svg" alt="YouTube Old Layout - userscript" width="48.5%"></a>
-</p>
-
-<p align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/section-toolkit.svg" alt="02 / The toolkit" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/toolkit-panel.svg" alt="Toolkit: OpenCode, DeepSeek, Cloudflare, TypeScript, JavaScript, Godot" width="100%">
-</p>
-
-<p align="center">
-  AI is my main development multiplier. I use coding agents for planning, implementation, testing and iteration.<br>
-  I focus on product direction, architecture and getting projects shipped.
-</p>
-
-<p align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/section-transmission.svg" alt="03 / Transmission" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/transmission-panel.svg" alt="Transmission channel open" width="100%">
-</p>
-
-<p align="center">
-  <strong>Have an interesting idea or want to support an indie project?</strong>
-</p>
-
-<p align="center">
-  <a href="https://boosty.to/ga4ignida"><img src="assets/btn-boosty.svg" alt="Support on Boosty" height="44"></a>
-</p>
-
-<p align="center">
-  <sub>MADE AFTER DARK &#183; POWERED BY AI &#183; BUILT WITH CURIOSITY</sub>
+  <sub>MADE AFTER DARK · POWERED BY AI · BUILT WITH CURIOSITY</sub>
 </p>
